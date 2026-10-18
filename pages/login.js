@@ -1,16 +1,16 @@
-class login {
-    constructor(page){
-        this.page=page
-        this.username=''   // xpath in single cort
-        this.password=''  // xpath in single cort
-        this.loginbutton='' // xpath in single cort
+class LoginPage {
+    constructor(page) {
+        this.page = page;
+        this.username = '//input[@name="username"]';
+        this.password = '//input[@name="password"]';
+        this.loginbutton = '//button[@type="submit"]';
     }
 
-    async logintoApp(){
-        await this.page.fill(this.username,"Admin")
-        await this.page.fill(this.password,"admin123")
-        await this.page.click(this.loginbutton)
-
+    async logintoApp() {
+        await this.page.locator(this.username).fill('Admin');
+        await this.page.locator(this.password).fill('admin123');
+        await this.page.locator(this.loginbutton).click();
     }
 }
-module.exports = login;
+
+export default LoginPage;
