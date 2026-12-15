@@ -161,3 +161,46 @@ npx playwright test -g "OrangeHRM_codegen" --headed         // Run the test thro
 npx playwright codegen -o .\tests\PlaywrightCodeGen.spec.js    // create a separate file where codegen script automatic written.
 npx playwright test -g "OrangeHRM_codegen" --headed --trace  // track the error
 npx playwright test --ui //debugging through UI
+
+
+## Remember
+textContent() – Get text from an element
+toContain() – Verify that text contains something
+
+
+
+
+## Useful Allure commands
+Command	Purpose
+npm install --save-dev allure-playwright --->Install
+npm install --save-dev allure-commandline --->install the Allure command-line tool
+config ---> reporter: [
+    ['list'],
+    ['allure-playwright']
+  ],
+npx allure generate allure-results --clean -o allure-report	--->Generate HTML report
+npx allure open allure-report	--->Open generated report
+npx allure serve allure-results	 --->Generate and open report directly
+npx playwright test	 --->Execute test cases
+
+
+## Maximize Browser
+ use: {
+        headless: false,
+
+        launchOptions: {
+            args: ['--start-maximized']
+        },
+
+        viewport: null
+    }
+
+    or
+    use: {
+    viewport: {
+        width: 1920,
+        height: 1080
+    }
+}
+
+page.setViewportSize()     ---> Changes viewport size during execution
