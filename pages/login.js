@@ -10,6 +10,7 @@ class LoginPage {
         await this.page.locator(this.username).fill('Admin');
         await this.page.locator(this.password).fill('admin123');
         await this.page.locator(this.loginbutton).click();
+        await this.page.pause();
     }
 }
 
