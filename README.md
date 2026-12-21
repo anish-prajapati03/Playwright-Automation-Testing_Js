@@ -161,12 +161,14 @@ npx playwright test -g "OrangeHRM_codegen" --headed         // Run the test thro
 npx playwright codegen -o .\tests\PlaywrightCodeGen.spec.js    // create a separate file where codegen script automatic written.
 npx playwright test -g "OrangeHRM_codegen" --headed --trace  // track the error
 npx playwright test --ui //debugging through UI
+npx playwright test --headed --debug         // run in debug mode
+npx playwright test file path --project=chromium --headed   //execute on specifics browser
 
 
 ## Remember
 textContent() – Get text from an element
 toContain() – Verify that text contains something
-
+toBe()  
 
 
 
@@ -204,3 +206,5 @@ npx playwright test	 --->Execute test cases
 }
 
 page.setViewportSize()     ---> Changes viewport size during execution
+
+

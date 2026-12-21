@@ -1,4 +1,3 @@
-
 const { test, expect } = require('@playwright/test');
 const { Register } = require('../pages/Register');
 const path = require('path');
